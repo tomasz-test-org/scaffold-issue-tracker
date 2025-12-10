@@ -78,7 +78,7 @@ export default function KanbanBoard() {
               <div className="flex-1 space-y-2 overflow-y-auto">
                 {columnIssues.length === 0 ? (
                   <div className="h-24 border-2 border-dashed border-border-secondary rounded-lg flex items-center justify-center">
-                    <p className="text-sm text-text-tertiary">No issues</p>
+                    <p className="text-sm text-text-tertiary">Nothing here yet</p>
                   </div>
                 ) : (
                   columnIssues.map((issue) => (
