@@ -159,7 +159,7 @@ export default function CreateIssueButton() {
 
                 <div>
                   <label className="block text-sm font-medium text-text-secondary mb-2">
-                    Assignee
+                    My Role
                   </label>
                   <select
                     value={assigneeId}
