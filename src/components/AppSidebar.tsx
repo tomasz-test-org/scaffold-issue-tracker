@@ -18,6 +18,31 @@ export default function AppSidebar() {
 
   return (
     <aside className="w-60 border-r border-border-primary bg-bg-elevated flex flex-col h-full">
+      <div className="p-3">
+        <div className="rounded-lg bg-[#FFC53D] p-3 shadow-md">
+          <div className="flex items-start justify-between gap-3">
+            <div className="space-y-3">
+              <div className="flex items-center gap-2">
+                <div className="w-10 h-10 rounded-full bg-white/60 text-text-primary font-semibold flex items-center justify-center">
+                  T
+                </div>
+                <span className="text-base font-medium text-text-primary">
+                  Tomasz's Workspace
+                </span>
+              </div>
+              <div className="flex items-center gap-2 text-sm text-text-secondary">
+                <div className="w-7 h-7 rounded-full bg-white/80 flex items-center justify-center text-xs font-medium text-text-primary">
+                  T
+                </div>
+                <span className="text-text-primary">Tomasz Cichociński</span>
+              </div>
+            </div>
+            <button className="h-8 px-3 rounded-md border border-black/20 text-sm font-medium text-text-primary hover:bg-black/5">
+              Upgrade
+            </button>
+          </div>
+        </div>
+      </div>
       <div className="p-3 space-y-1">
         <button
           onClick={() => setStatusFilter("all")}
