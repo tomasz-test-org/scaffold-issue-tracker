@@ -157,7 +157,7 @@ export default function IssueModal({ issue, onClose }: IssueModalProps) {
 
             <div>
               <label className="block text-sm font-medium text-text-secondary mb-2">
-                Assignee
+                My Role
               </label>
               <select
                 value={selectedAssigneeId}
