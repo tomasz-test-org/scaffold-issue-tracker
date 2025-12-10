@@ -29,9 +29,18 @@ export default function LiveWidget() {
           </div>
           <div className="flex items-center gap-2">
             <div className="flex -space-x-2">
-              <div className="w-6 h-6 rounded-full bg-twitter-border border-2 border-twitter-dark-gray" />
-              <div className="w-6 h-6 rounded-full bg-twitter-border border-2 border-twitter-dark-gray" />
-              <div className="w-6 h-6 rounded-full bg-twitter-border border-2 border-twitter-dark-gray" />
+              <div
+                className="w-6 h-6 rounded-full border-2 border-twitter-dark-gray"
+                style={{ backgroundColor: "#71E3BD" }}
+              />
+              <div
+                className="w-6 h-6 rounded-full border-2 border-twitter-dark-gray"
+                style={{ backgroundColor: "#EE518A" }}
+              />
+              <div
+                className="w-6 h-6 rounded-full border-2 border-twitter-dark-gray"
+                style={{ backgroundColor: "#FFD60A" }}
+              />
             </div>
             <span className="text-twitter-text-secondary text-sm">+8.3K</span>
           </div>
