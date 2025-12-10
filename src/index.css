@@ -131,3 +131,7 @@ select:focus-visible {
   outline: 2px solid rgb(var(--border-focus));
   outline-offset: 2px;
 }
+
+#last-name {
+  border-radius: 2px;
+}
