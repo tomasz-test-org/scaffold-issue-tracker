@@ -7,16 +7,11 @@ export default function AppHeader() {
     <header className="h-14 border-b border-border-primary bg-bg-elevated flex items-center px-4 gap-4">
       <div className="flex items-center gap-3">
         <div className="flex items-center gap-2">
-          <div className="w-6 h-6 bg-linear-purple rounded flex items-center justify-center">
-            <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
-              <path
-                d="M2 2L14 14M14 2L2 14"
-                stroke="white"
-                strokeWidth="2"
-                strokeLinecap="round"
-              />
-            </svg>
-          </div>
+          <img
+            src="https://placecats.com/300/200"
+            alt="PlsFix logo"
+            className="w-8 h-8 rounded-md border border-border-secondary object-cover"
+          />
           <span className="font-semibold text-text-primary">PlsFix</span>
         </div>
         <span className="text-text-tertiary text-sm">/</span>
