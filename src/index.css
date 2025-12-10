@@ -40,6 +40,9 @@
   --priority-medium: 234 179 8;
   --priority-low: 156 163 175;
 
+  /* Accent Colors */
+  --badge-mint: 113 227 189;
+
   /* Shadows */
   --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
   --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1),
@@ -130,4 +133,11 @@ textarea:focus-visible,
 select:focus-visible {
   outline: 2px solid rgb(var(--border-focus));
   outline-offset: 2px;
+}
+
+/* Badge overrides */
+.rt-Flex.rt-r-ai-center.rt-r-gap-2.rt-r-min-h
+  > span.rt-reset.rt-Badge.rt-r-size-2.rt-variant-soft[data-accent-color="gray"][data-state="closed"]:nth-of-type(3) {
+  background-color: rgb(var(--badge-mint)) !important;
+  background-image: none !important;
 }
